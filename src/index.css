@@ -26,6 +26,7 @@
   --animate-pop: pop 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
   --animate-float: float 7s ease-in-out infinite;
   --animate-shimmer: shimmer 1.6s infinite linear;
+  --animate-marquee: marquee 40s linear infinite;
 
   @keyframes fade-up {
     from { opacity: 0; transform: translateY(18px); }
@@ -46,6 +47,9 @@
   @keyframes shimmer {
     from { background-position: -200% 0; }
     to { background-position: 200% 0; }
+  }
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
   }
 }
 
@@ -107,6 +111,13 @@
   ::selection {
     background: var(--color-brand-500);
     color: #fff;
+  }
+  /* A grid with no explicit columns gets one column that never grows wider
+     than its container, so wide children (scrolling tab bars, long rows)
+     can't push the page past the screen on phones. Any grid-cols-* utility
+     still overrides this. */
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
   }
   button, a, input, select, textarea {
     outline-offset: 2px;

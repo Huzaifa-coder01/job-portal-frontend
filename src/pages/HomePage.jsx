@@ -131,17 +131,32 @@ const TrustedBy = () => (
   <section className="border-y border-line bg-surface/60 py-8">
     <div className="container-x">
       <p className="text-center text-sm font-semibold text-ink-3">Hiring now at fast-growing teams</p>
-      <div className="mt-5 flex flex-wrap items-center justify-center gap-x-10 gap-y-4">
-        {companies.slice(0, 8).map((c) => (
-          <Link
-            key={c.id}
-            to={`/companies/${c.id}`}
-            className="flex items-center gap-2.5 text-ink-3 grayscale transition hover:text-ink hover:grayscale-0"
-          >
-            <CompanyLogo company={c} size="sm" />
-            <span className="text-[15px] font-bold">{c.name}</span>
-          </Link>
-        ))}
+      {/* Endless logo row: the list is rendered twice and slid left by half
+          its width, so the loop is seamless. With reduced motion it becomes
+          a static, wrapped row instead. */}
+      <div className="group mt-5 overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)] motion-reduce:[mask-image:none]">
+        <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused] motion-reduce:w-auto motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-4">
+          {[0, 1].map((copy) => (
+            <ul
+              key={copy}
+              aria-hidden={copy === 1 || undefined}
+              className={`flex shrink-0 items-center gap-12 pr-12 motion-reduce:flex-wrap motion-reduce:justify-center ${copy === 1 ? "motion-reduce:hidden" : ""}`}
+            >
+              {companies.slice(0, 8).map((c) => (
+                <li key={c.id}>
+                  <Link
+                    to={`/companies/${c.id}`}
+                    tabIndex={copy === 1 ? -1 : undefined}
+                    className="flex items-center gap-2.5 whitespace-nowrap text-ink-3 grayscale transition hover:text-ink hover:grayscale-0"
+                  >
+                    <CompanyLogo company={c} size="sm" />
+                    <span className="text-[15px] font-bold">{c.name}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ))}
+        </div>
       </div>
     </div>
   </section>

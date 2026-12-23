@@ -1,6 +1,12 @@
 import { NavLink, Outlet } from "react-router-dom";
 import {
-  Bookmark, FileText, LayoutDashboard, PlusCircle, Briefcase, Users, UserCog,
+  Bookmark,
+  FileText,
+  LayoutDashboard,
+  PlusCircle,
+  Briefcase,
+  Users,
+  UserCog,
 } from "lucide-react";
 import { useAuth } from "../../hooks/useAuth";
 import { Avatar } from "../../components/ui/Common";
@@ -35,14 +41,16 @@ const DashboardLayout = () => {
             <div className="min-w-0">
               <p className="truncate font-bold text-ink">{user.name}</p>
               <p className="truncate text-xs text-ink-3">
-                {user.role === "employer" ? user.companyName : user.headline || "Candidate"}
+                {user.role === "employer"
+                  ? user.companyName
+                  : user.headline || "Candidate"}
               </p>
             </div>
           </div>
         </div>
         <nav
           aria-label="Dashboard"
-          className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-4 lg:flex-col lg:gap-1 lg:overflow-visible lg:px-0 lg:pb-0"
+          className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [mask-image:linear-gradient(to_right,#000_calc(100%-48px),transparent)] [scrollbar-width:none] sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-4 lg:flex-col lg:gap-1 lg:overflow-visible lg:px-0 lg:pb-0 lg:[mask-image:none]"
         >
           {items.map((item) => (
             <NavLink
