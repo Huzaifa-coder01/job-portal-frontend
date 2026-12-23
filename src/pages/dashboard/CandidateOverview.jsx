@@ -103,12 +103,12 @@ const CandidateOverview = () => {
               <span className="text-2xl font-extrabold text-brand-text">{pct}%</span>
             </div>
             <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface-2" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
-              <div className="h-full rounded-full bg-gradient-to-r from-brand-500 to-pink-500 transition-all duration-700" style={{ width: `${pct}%` }} />
+              <div className="h-full rounded-full bg-linear-to-r from-brand-500 to-pink-500 transition-all duration-700" style={{ width: `${pct}%` }} />
             </div>
             <ul className="mt-5 space-y-3">
               {checklist.map((c) => (
                 <li key={c.label} className="flex items-center gap-2.5 text-sm">
-                  {c.done ? <CheckCircle2 className="size-[18px] text-emerald-500" /> : <Circle className="size-[18px] text-ink-3" />}
+                  {c.done ? <CheckCircle2 className="size-4.5 text-emerald-500" /> : <Circle className="size-4.5 text-ink-3" />}
                   <span className={c.done ? "text-ink-3 line-through" : "font-medium text-ink"}>{c.label}</span>
                 </li>
               ))}

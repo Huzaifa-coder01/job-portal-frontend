@@ -35,12 +35,12 @@ const CompaniesPage = () => {
       <div className="mt-8 flex flex-col gap-4">
         <label className="relative block max-w-md">
           <span className="sr-only">Search companies</span>
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 size-[18px] -translate-y-1/2 text-ink-3" />
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4.5 -translate-y-1/2 text-ink-3" />
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search companies, industries or cities"
-            className="field !pl-10"
+            className="field pl-10!"
           />
         </label>
         <div className="flex flex-wrap gap-2">

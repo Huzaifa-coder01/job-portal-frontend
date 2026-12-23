@@ -50,7 +50,7 @@ const Navbar = () => {
 
   const ThemeButton = (
     <button onClick={toggle} className="icon-btn" aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}>
-      {dark ? <Sun className="size-[18px]" /> : <Moon className="size-[18px]" />}
+      {dark ? <Sun className="size-4.5" /> : <Moon className="size-4.5" />}
     </button>
   );
 
@@ -63,7 +63,7 @@ const Navbar = () => {
           : "border-transparent bg-transparent",
       )}
     >
-      <div className="container-x flex h-[68px] items-center justify-between gap-6">
+      <div className="container-x flex h-17 items-center justify-between gap-6">
         <div className="flex items-center gap-8">
           <Logo />
           <nav className="hidden items-center gap-1 md:flex" aria-label="Main">
@@ -88,7 +88,7 @@ const Navbar = () => {
                 aria-expanded={menuOpen}
               >
                 <Avatar name={user.name} size="sm" />
-                <span className="max-w-[110px] truncate text-sm font-semibold text-ink">{user.name.split(" ")[0]}</span>
+                <span className="max-w-27.5 truncate text-sm font-semibold text-ink">{user.name.split(" ")[0]}</span>
                 <ChevronDown className={cn("size-4 text-ink-3 transition", menuOpen && "rotate-180")} />
               </button>
               {menuOpen && (

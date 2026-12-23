@@ -13,7 +13,7 @@ const AuthLayout = ({ title, subtitle, children, footer }) => {
   const t = testimonials[0];
   return (
     <div className="grid min-h-screen lg:grid-cols-[1.05fr_1fr]">
-      <aside className="relative hidden overflow-hidden bg-gradient-to-br from-brand-800 via-brand-700 to-[#8d3df0] p-12 text-white lg:flex lg:flex-col lg:justify-between">
+      <aside className="relative hidden overflow-hidden bg-linear-to-br from-brand-800 via-brand-700 to-[#8d3df0] p-12 text-white lg:flex lg:flex-col lg:justify-between">
         <div className="pointer-events-none absolute -left-20 top-1/3 size-96 rounded-full bg-white/10 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 right-0 size-96 rounded-full bg-pink-400/20 blur-3xl" />
         <Logo light className="relative" />

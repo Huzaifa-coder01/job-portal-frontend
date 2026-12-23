@@ -14,9 +14,9 @@ const TagInput = ({ id, value, onChange, placeholder = "Add a skill and press En
   };
 
   return (
-    <div className="field flex flex-wrap items-center gap-2 !p-2 focus-within:border-brand-500 focus-within:ring-4 focus-within:ring-brand-500/15">
+    <div className="field flex flex-wrap items-center gap-2 p-2! focus-within:border-brand-500 focus-within:ring-4 focus-within:ring-brand-500/15">
       {value.map((tag) => (
-        <span key={tag} className="badge badge-brand !rounded-lg !py-1.5">
+        <span key={tag} className="badge badge-brand rounded-lg! py-1.5!">
           {tag}
           <button type="button" onClick={() => onChange(value.filter((v) => v !== tag))} aria-label={`Remove ${tag}`} className="rounded p-0.5 hover:bg-brand-500/20">
             <X className="size-3" />
@@ -37,7 +37,7 @@ const TagInput = ({ id, value, onChange, placeholder = "Add a skill and press En
         }}
         onBlur={add}
         placeholder={value.length ? "" : placeholder}
-        className="min-w-[140px] flex-1 bg-transparent px-1.5 py-1 text-sm text-ink placeholder:text-ink-3 focus:outline-none"
+        className="min-w-35 flex-1 bg-transparent px-1.5 py-1 text-sm text-ink placeholder:text-ink-3 focus:outline-none"
       />
     </div>
   );

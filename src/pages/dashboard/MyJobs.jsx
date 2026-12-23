@@ -51,10 +51,10 @@ const MyJobs = () => {
                   <Link to={`/dashboard/applicants?job=${job.id}`} className="btn btn-secondary btn-sm">
                     <Users className="size-4" /> {count} applicants
                   </Link>
-                  <Link to={`/jobs/${job.id}`} className="icon-btn !size-9" aria-label={`View ${job.title}`}>
+                  <Link to={`/jobs/${job.id}`} className="icon-btn size-9!" aria-label={`View ${job.title}`}>
                     <ExternalLink className="size-4" />
                   </Link>
-                  <button onClick={() => setToClose(job)} className="icon-btn !size-9 hover:!border-red-300 hover:!text-red-600" aria-label={`Close ${job.title}`}>
+                  <button onClick={() => setToClose(job)} className="icon-btn size-9! hover:border-red-300! hover:text-red-600!" aria-label={`Close ${job.title}`}>
                     <Trash2 className="size-4" />
                   </button>
                 </div>
@@ -70,7 +70,7 @@ const MyJobs = () => {
         </p>
         <div className="mt-6 flex justify-end gap-3">
           <button className="btn btn-secondary" onClick={() => setToClose(null)}>Keep it open</button>
-          <button className="btn btn-primary !bg-red-600 hover:!bg-red-700" onClick={confirmClose}>Close listing</button>
+          <button className="btn btn-primary bg-red-600! hover:bg-red-700!" onClick={confirmClose}>Close listing</button>
         </div>
       </Modal>
     </div>

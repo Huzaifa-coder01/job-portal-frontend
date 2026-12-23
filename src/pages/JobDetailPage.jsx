@@ -27,7 +27,7 @@ const BulletList = ({ items }) => (
   <ul className="space-y-3">
     {items.map((item) => (
       <li key={item} className="flex gap-3 text-ink-2">
-        <CheckCircle2 className="mt-0.5 size-[18px] shrink-0 text-brand-500" />
+        <CheckCircle2 className="mt-0.5 size-4.5 shrink-0 text-brand-500" />
         <span className="leading-relaxed">{item}</span>
       </li>
     ))}
@@ -145,8 +145,8 @@ const JobDetailPage = () => {
             </div>
           </div>
           <div className="hidden shrink-0 items-center gap-2.5 md:flex">
-            <button onClick={share} className="icon-btn" aria-label="Copy link to share"><Share2 className="size-[18px]" /></button>
-            <SaveButton jobId={job.id} className="!size-10" />
+            <button onClick={share} className="icon-btn" aria-label="Copy link to share"><Share2 className="size-4.5" /></button>
+            <SaveButton jobId={job.id} className="size-10!" />
             {renderApply()}
           </div>
         </div>
@@ -221,14 +221,14 @@ const JobDetailPage = () => {
         <section className="mt-14">
           <h2 className="mb-5 text-2xl font-extrabold text-ink">Similar jobs</h2>
           <div className="grid gap-4 lg:grid-cols-3">
-            {similar.map((j) => <JobCard key={j.id} job={j} className="[&_.chip]:hidden [&_.badge-amber]:!hidden" />)}
+            {similar.map((j) => <JobCard key={j.id} job={j} className="[&_.chip]:hidden [&_.badge-amber]:hidden!" />)}
           </div>
         </section>
       )}
 
       {/* Mobile sticky action bar */}
       <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-2.5 border-t border-line bg-surface/90 p-3 backdrop-blur-xl md:hidden">
-        <SaveButton jobId={job.id} className="!size-12 !rounded-2xl" />
+        <SaveButton jobId={job.id} className="size-12! rounded-2xl!" />
         <div className="flex-1">{renderApply(true)}</div>
       </div>
 

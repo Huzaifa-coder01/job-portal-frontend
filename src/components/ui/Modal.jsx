@@ -24,7 +24,7 @@ const Modal = ({ open, onClose, title, description, children, className }) => {
   if (!open) return null;
 
   return createPortal(
-    <div className="fixed inset-0 z-[100] flex items-end justify-center sm:items-center sm:p-4">
+    <div className="fixed inset-0 z-100 flex items-end justify-center sm:items-center sm:p-4">
       <div
         className="absolute inset-0 animate-fade-in bg-slate-950/60 backdrop-blur-sm"
         onClick={onClose}
@@ -47,7 +47,7 @@ const Modal = ({ open, onClose, title, description, children, className }) => {
             <h2 className="text-lg font-bold text-ink">{title}</h2>
             {description && <p className="mt-0.5 text-sm text-ink-2">{description}</p>}
           </div>
-          <button onClick={onClose} className="icon-btn !size-9 shrink-0" aria-label="Close dialog">
+          <button onClick={onClose} className="icon-btn size-9! shrink-0" aria-label="Close dialog">
             <X className="size-4" />
           </button>
         </div>

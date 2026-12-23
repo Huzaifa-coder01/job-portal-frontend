@@ -114,7 +114,7 @@ const Applications = () => {
 
               {a.status !== "Offer" && (
                 <div className="mt-4 flex justify-end">
-                  <button onClick={() => withdrawApplication(a.id)} className="btn btn-ghost btn-sm text-ink-3 hover:!text-red-600">
+                  <button onClick={() => withdrawApplication(a.id)} className="btn btn-ghost btn-sm text-ink-3 hover:text-red-600!">
                     <Trash2 className="size-4" /> Withdraw
                   </button>
                 </div>

@@ -100,7 +100,7 @@ const JobsPage = () => {
                 <select
                   value={filters.sort || (filters.q ? "relevance" : "recent")}
                   onChange={(e) => update({ sort: e.target.value })}
-                  className="field !w-auto !py-1.5"
+                  className="field w-auto! py-1.5!"
                 >
                   {SORTS.filter((s) => s.id !== "relevance" || filters.q).map((s) => (
                     <option key={s.id} value={s.id}>{s.label}</option>

@@ -74,7 +74,7 @@ const LoginPage = () => {
               className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg p-1 text-ink-3 hover:text-ink"
               aria-label={show ? "Hide password" : "Show password"}
             >
-              {show ? <EyeOff className="size-[18px]" /> : <Eye className="size-[18px]" />}
+              {show ? <EyeOff className="size-4.5" /> : <Eye className="size-4.5" />}
             </button>
           }
         />

@@ -56,7 +56,7 @@ const EmployerOverview = () => {
             {series.map((s, i) => (
               <div key={i} className="group relative flex h-full flex-1 flex-col justify-end">
                 <div
-                  className="w-full rounded-t-md bg-gradient-to-t from-brand-600 to-brand-400 transition-all duration-500 group-hover:from-brand-700 group-hover:to-brand-500"
+                  className="w-full rounded-t-md bg-linear-to-t from-brand-600 to-brand-400 transition-all duration-500 group-hover:from-brand-700 group-hover:to-brand-500"
                   style={{ height: `${Math.max((s.count / max) * 100, s.count ? 6 : 2)}%`, opacity: s.count ? 1 : 0.25 }}
                 />
                 <span className="pointer-events-none absolute -top-9 left-1/2 z-10 -translate-x-1/2 whitespace-nowrap rounded-lg bg-ink px-2 py-1 text-xs font-semibold text-bg opacity-0 transition group-hover:opacity-100">

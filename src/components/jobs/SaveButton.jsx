@@ -35,11 +35,11 @@ const SaveButton = ({ jobId, className, withLabel = false }) => {
         withLabel
           ? "btn btn-secondary"
           : "inline-flex size-9 items-center justify-center rounded-xl border border-line bg-surface text-ink-3 transition hover:border-brand-300 hover:text-brand-text",
-        saved && "!border-brand-300 !bg-brand-soft !text-brand-text",
+        saved && "border-brand-300! bg-brand-soft! text-brand-text!",
         className,
       )}
     >
-      <Bookmark className={cn("size-[18px]", saved && "fill-current")} />
+      <Bookmark className={cn("size-4.5", saved && "fill-current")} />
       {withLabel && (saved ? "Saved" : "Save")}
     </button>
   );

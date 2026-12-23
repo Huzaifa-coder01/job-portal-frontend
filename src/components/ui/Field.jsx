@@ -2,10 +2,10 @@ const Field = ({ id, label, icon: Icon, error, right, ...props }) => (
   <div>
     <label htmlFor={id} className="label">{label}</label>
     <div className="relative">
-      {Icon && <Icon className="pointer-events-none absolute left-3.5 top-1/2 size-[18px] -translate-y-1/2 text-ink-3" />}
+      {Icon && <Icon className="pointer-events-none absolute left-3.5 top-1/2 size-4.5 -translate-y-1/2 text-ink-3" />}
       <input
         id={id}
-        className={`field ${Icon ? "!pl-10" : ""} ${right ? "!pr-11" : ""} ${error ? "!border-red-400 focus:!ring-red-500/15" : ""}`}
+        className={`field ${Icon ? "pl-10!" : ""} ${right ? "pr-11!" : ""} ${error ? "border-red-400! focus:ring-red-500/15!" : ""}`}
         aria-invalid={Boolean(error)}
         aria-describedby={error ? `${id}-error` : undefined}
         {...props}

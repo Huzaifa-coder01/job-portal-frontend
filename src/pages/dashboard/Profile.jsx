@@ -70,12 +70,12 @@ const Profile = () => {
         </div>
         <div>
           <span className="label">Email</span>
-          <div className="field flex items-center gap-2.5 !bg-surface-2 text-ink-2"><Mail className="size-4" /> {user.email}</div>
+          <div className="field flex items-center gap-2.5 bg-surface-2! text-ink-2"><Mail className="size-4" /> {user.email}</div>
         </div>
         {!isCandidate && (
           <div>
             <span className="label">Company</span>
-            <div className="field flex items-center gap-2.5 !bg-surface-2 text-ink-2"><Building2 className="size-4" /> {user.companyName}</div>
+            <div className="field flex items-center gap-2.5 bg-surface-2! text-ink-2"><Building2 className="size-4" /> {user.companyName}</div>
           </div>
         )}
       </Card>

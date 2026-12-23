@@ -83,17 +83,17 @@ const Applicants = () => {
                 <div className="min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <h2 className="truncate font-bold text-ink">{a.applicant.name}</h2>
-                    <span className="badge badge-green !py-0.5"><Zap className="size-3" />{a.match}% match</span>
+                    <span className="badge badge-green py-0.5!"><Zap className="size-3" />{a.match}% match</span>
                   </div>
                   <p className="truncate text-sm text-ink-2">{a.applicant.headline} · {a.applicant.years} yrs exp.</p>
                   <p className="mt-0.5 flex items-center gap-1 text-xs text-ink-3"><MapPin className="size-3" />{a.applicant.location} · Applied {timeAgo(a.appliedAt).toLowerCase()}</p>
                 </div>
               </div>
-              <div className="hidden flex-wrap gap-1.5 xl:flex xl:max-w-[220px]">
+              <div className="hidden flex-wrap gap-1.5 xl:flex xl:max-w-55">
                 {a.applicant.skills.slice(0, 3).map((s) => <span key={s} className="chip">{s}</span>)}
               </div>
               <div className="flex items-center gap-2">
-                <button className="icon-btn !size-9" aria-label={`Download resume for ${a.applicant.name}`} onClick={() => toast(`Downloading ${a.resumeName}…`, { icon: "📄" })}>
+                <button className="icon-btn size-9!" aria-label={`Download resume for ${a.applicant.name}`} onClick={() => toast(`Downloading ${a.resumeName}…`, { icon: "📄" })}>
                   <Download className="size-4" />
                 </button>
                 <select

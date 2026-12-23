@@ -40,7 +40,7 @@ const CompanyDetailPage = () => {
         <div className="px-6 pb-7 sm:px-8">
           <div className="-mt-10 flex flex-col gap-5 sm:-mt-12 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-end">
-              <CompanyLogo company={company} size="xl" className="!ring-4 !ring-surface" />
+              <CompanyLogo company={company} size="xl" className="ring-4! ring-surface!" />
               <div>
                 <h1 className="text-2xl font-extrabold text-ink sm:text-3xl">{company.name}</h1>
                 <p className="mt-1 text-ink-2">{company.tagline}</p>
@@ -83,7 +83,7 @@ const CompanyDetailPage = () => {
 
         <aside>
           <div className="card sticky top-24 p-6">
-            <h2 className="flex items-center gap-2 font-bold text-ink"><Gift className="size-[18px] text-brand-500" /> Perks & benefits</h2>
+            <h2 className="flex items-center gap-2 font-bold text-ink"><Gift className="size-4.5 text-brand-500" /> Perks & benefits</h2>
             <ul className="mt-4 space-y-3">
               {company.perks.map((p) => (
                 <li key={p} className="flex gap-3 text-sm text-ink-2">

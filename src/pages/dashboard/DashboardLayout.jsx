@@ -50,7 +50,7 @@ const DashboardLayout = () => {
         </div>
         <nav
           aria-label="Dashboard"
-          className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [mask-image:linear-gradient(to_right,#000_calc(100%-48px),transparent)] [scrollbar-width:none] sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-4 lg:flex-col lg:gap-1 lg:overflow-visible lg:px-0 lg:pb-0 lg:[mask-image:none]"
+          className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 mask-[linear-gradient(to_right,#000_calc(100%-48px),transparent)] scrollbar-none sm:-mx-6 sm:px-6 lg:mx-0 lg:mt-4 lg:flex-col lg:gap-1 lg:overflow-visible lg:px-0 lg:pb-0 lg:mask-none"
         >
           {items.map((item) => (
             <NavLink
@@ -66,7 +66,7 @@ const DashboardLayout = () => {
                 )
               }
             >
-              <item.icon className="size-[18px]" /> {item.label}
+              <item.icon className="size-4.5" /> {item.label}
             </NavLink>
           ))}
         </nav>

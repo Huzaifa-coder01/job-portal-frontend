@@ -39,7 +39,7 @@ export const SectionHeading = ({ eyebrow, title, description, action, center }) 
 );
 
 export const Avatar = ({ name, colors, size = "md", className }) => (
-  <Monogram name={name} colors={colors ?? ["#6b5bff", "#e0689c"]} size={size} className={cn("!rounded-full", className)} />
+  <Monogram name={name} colors={colors ?? ["#6b5bff", "#e0689c"]} size={size} className={cn("rounded-full!", className)} />
 );
 
 const STATUS_STYLES = {
@@ -64,7 +64,7 @@ export const Pagination = ({ page, pages, onChange }) => {
   const withGaps = items.flatMap((p, i) => (i && p - items[i - 1] > 1 ? ["…" + p, p] : [p]));
   return (
     <nav className="mt-8 flex items-center justify-center gap-1.5" aria-label="Pagination">
-      <button className="icon-btn !size-9" disabled={page === 1} onClick={() => onChange(page - 1)} aria-label="Previous page">
+      <button className="icon-btn size-9!" disabled={page === 1} onClick={() => onChange(page - 1)} aria-label="Previous page">
         <ChevronLeft className="size-4" />
       </button>
       {withGaps.map((p) =>
@@ -84,7 +84,7 @@ export const Pagination = ({ page, pages, onChange }) => {
           </button>
         ),
       )}
-      <button className="icon-btn !size-9" disabled={page === pages} onClick={() => onChange(page + 1)} aria-label="Next page">
+      <button className="icon-btn size-9!" disabled={page === pages} onClick={() => onChange(page + 1)} aria-label="Next page">
         <ChevronRight className="size-4" />
       </button>
     </nav>
@@ -118,7 +118,7 @@ export const Stat = ({ icon: Icon, label, value, hint, tone = "brand" }) => {
       <div className="flex items-center justify-between">
         <p className="text-sm font-medium text-ink-2">{label}</p>
         <span className={cn("flex size-9 items-center justify-center rounded-xl", tones[tone])}>
-          <Icon className="size-[18px]" />
+          <Icon className="size-4.5" />
         </span>
       </div>
       <p className="mt-3 text-3xl font-extrabold tracking-tight text-ink">{value}</p>

@@ -40,11 +40,11 @@ const Hero = () => {
   return (
     <section className="relative overflow-hidden">
       <div className="bg-grid pointer-events-none absolute inset-0 -z-10" />
-      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-[520px] w-[920px] -translate-x-1/2 rounded-full bg-brand-500/20 blur-[120px]" />
-      <div className="pointer-events-none absolute -right-24 top-24 -z-10 size-[360px] rounded-full bg-pink-400/20 blur-[110px]" />
+      <div className="pointer-events-none absolute -top-40 left-1/2 -z-10 h-130 w-230 -translate-x-1/2 rounded-full bg-brand-500/20 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-24 top-24 -z-10 size-90 rounded-full bg-pink-400/20 blur-[110px]" />
 
       {/* Floating product teasers (large screens only) */}
-      <div className="pointer-events-none absolute inset-x-0 top-24 mx-auto hidden max-w-[1400px] xl:block" aria-hidden="true">
+      <div className="pointer-events-none absolute inset-x-0 top-24 mx-auto hidden max-w-350 xl:block" aria-hidden="true">
         <div className="absolute left-8 top-10 w-64 -rotate-3 animate-float card p-4">
           <div className="flex items-center gap-3">
             <CompanyLogo company={companies[2]} size="sm" />
@@ -69,7 +69,7 @@ const Hero = () => {
             </div>
           </div>
         </div>
-        <div className="absolute left-24 top-[300px] animate-float card flex items-center gap-2.5 px-3.5 py-2.5 [animation-delay:-5s]">
+        <div className="absolute left-24 top-75 animate-float card flex items-center gap-2.5 px-3.5 py-2.5 [animation-delay:-5s]">
           <BellRing className="size-4 text-brand-text" />
           <span className="text-xs font-semibold text-ink">12 new jobs match your alerts</span>
         </div>
@@ -134,7 +134,7 @@ const TrustedBy = () => (
       {/* Endless logo row: the list is rendered twice and slid left by half
           its width, so the loop is seamless. With reduced motion it becomes
           a static, wrapped row instead. */}
-      <div className="group mt-5 overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)] motion-reduce:[mask-image:none]">
+      <div className="group mt-5 overflow-hidden mask-[linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)] motion-reduce:mask-none">
         <div className="flex w-max animate-marquee group-hover:[animation-play-state:paused] motion-reduce:w-auto motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center motion-reduce:gap-y-4">
           {[0, 1].map((copy) => (
             <ul
@@ -186,7 +186,7 @@ const Categories = () => {
               className="card card-hover group animate-fade-up p-5"
               style={{ animationDelay: `${i * 40}ms` }}
             >
-              <span className={cn("flex size-11 items-center justify-center rounded-xl bg-gradient-to-br text-white shadow-md transition group-hover:scale-105", cat.tint)}>
+              <span className={cn("flex size-11 items-center justify-center rounded-xl bg-linear-to-br text-white shadow-md transition group-hover:scale-105", cat.tint)}>
                 <cat.icon className="size-5" />
               </span>
               <h3 className="mt-4 font-bold text-ink">{cat.label}</h3>
@@ -252,7 +252,7 @@ const EmployerBand = () => {
   const { user } = useAuth();
   return (
     <section className="container-x">
-      <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-700 via-brand-600 to-[#8d3df0] px-6 py-14 text-white sm:px-14">
+      <div className="relative overflow-hidden rounded-4xl bg-linear-to-br from-brand-700 via-brand-600 to-[#8d3df0] px-6 py-14 text-white sm:px-14">
         <div className="pointer-events-none absolute -right-20 -top-20 size-80 rounded-full bg-white/10 blur-3xl" />
         <div className="relative grid items-center gap-10 lg:grid-cols-2">
           <div>
@@ -278,7 +278,7 @@ const EmployerBand = () => {
             </div>
           </div>
           <div className="hidden lg:block" aria-hidden="true">
-            <div className="ml-auto max-w-sm rounded-2xl bg-white p-5 text-ink shadow-2xl [transform:rotate(2deg)]">
+            <div className="ml-auto max-w-sm rounded-2xl bg-white p-5 text-ink shadow-2xl transform-[rotate(2deg)]">
               <p className="text-sm font-bold">Senior Product Manager · 38 applicants</p>
               <div className="mt-4 space-y-3">
                 {[["Amelia Foster", 94, "Interview"], ["Omar Haddad", 90, "In Review"], ["Priya Nair", 89, "Applied"]].map(([n, m, s]) => (
